@@ -1,0 +1,20 @@
+node_modules/
+dist/
+.env*
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.png
+!tiger.png
+
+# Local research and drafts, outside the app's build
+/read-papers.js
+/analyse.js
+/classify.js
+/compile-cards.js
+/logic.js
+/urls.json
+/archive.json
+/art.js

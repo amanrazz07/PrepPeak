@@ -1,0 +1,22 @@
+{
+  "name": "preppeak",
+  "version": "1.0.0",
+  "description": "An interactive study planner and practice bank for SBI PO 2027.",
+  "private": true,
+  "scripts": {
+    "test": "node verify-cards.js && node test.js",
+    "build": "node verify-cards.js && vite build && node publish-pages.js",
+    "dev": "vite"
+  },
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^6.0.0",
+    "lucide": "^1.96.0",
+    "playwright": "^1.66.1",
+    "vite": "^8.4.6",
+    "vite-plugin-singlefile": "^2.3.4"
+  },
+  "devDependencies": {
+    "pdfjs-dist": "^6.5.438"
+  }
+}
